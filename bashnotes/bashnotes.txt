@@ -1,0 +1,11 @@
+pwd        # Show current directory
+ls         # List files
+cd folder  # Change directory
+cd ..      # Go back one folder
+mkdir test # Create a folder
+touch file.txt # Create a file
+
+cp file.txt copy.txt     # Copy file
+mv file.txt new.txt      # Rename file
+rm file.txt              # Delete file
+cat file.txt             # Show file contents
